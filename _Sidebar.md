@@ -1,7 +1,7 @@
 ## Day 1
 0. Introduction
-    - How to use this repo
-    - What we're doing
+    - How to use this git repo
+    - What we're doing and why
 1. How the web works
     - The authoring process
     - The browser
