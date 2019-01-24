@@ -1,7 +1,7 @@
 ## Day 1
 0. Introduction
     - How to use this repo
-    - What we plan to accomplish
+    - What we're doing
 1. How the web works
     - The authoring process
     - The browser
