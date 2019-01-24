@@ -11,7 +11,7 @@
 3. JavaScript
     - Demo
     - Exercise
-4. Component Hierarchy
+4. React & Component Hierarchy
     - Exercise
 5. Static Site
     - Demo
