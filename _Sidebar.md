@@ -1,5 +1,6 @@
 ## Day 1
 0. Introduction
+    - Requirements
     - How to use this git repo
     - What we're doing and why
 1. How the web works
@@ -8,10 +9,10 @@
 2. HTML and CSS
     - Demo
     - Exercise
-3. JavaScript & Typescript?
+3. JavaScript/Modularity & Typescript?
     - Demo
     - Exercise
-4. React & Component Hierarchy
+4. Intro to React & Component Hierarchy (React vs React Native)
     - Exercise
 5. Static Site
     - Demo
