@@ -1,31 +1,34 @@
 ## Day 1
-### Foundational
-0. How to use this repo
-1. How the web works (building and deploying)
-2. HTML/CSS (creating the DOM of a todo list)
-3. JS (what are we teaching here?)
-basic todo functionality
-write functions
-Why this is hard to scale
-Todo count
-3a What is React and why would we use it over JS? Hello world?
+0. Introduction
+    - Requirements (Chrome)
+    - What we're doing and why
+    - Should we require github account
+    - Link to msft account
 
-### Lunch
+1. Git/NPM Essentials
+    - npm init
+    - git init
+    - Using Git/GitHub (git fork, git clone, setup upstream, branch, push, PR ) - have alternative for no github account
+    - git reset
+    - git clean -dfx
 
-### Start the actual App
-4. Break design up into components (Footer, Header, input, todos)
-5. Represent the entire DOM with JSX (css file loaded into head)
-6. State driven Views (Props)(state based styling via classes)
-7. Input driven state (taking todo from input, toggling 'doneness' of todo item, pivot state filtering data)
+- How the web works
+    - The authoring process
+        webpack, tree shaking, innerloop vs dev loop, demo hot loading
+    - The browser
+- HTML and CSS
+- JavaScript/Modularity & Typescript?
+Lunch
+- Intro to React & Component Hierarchy (React vs React Native)
+- Static Site
+- State Driven Views
+- Input Driven State
+
 ## Day 2
-
-
-
-
-
-
-Modularity
-Class 
-Breaking things into functions  
-How to deal with 'this'
-Event handling
+1. Use Fabric Controls (Demo themes)
+2. Unit Testing - Basic Jest
+3. State Management Intro
+4. Creating Actions & Reducers
+5. Using Stores and Event Dispatching
+6. Connecting to persistant API
+6. Dev Tools, Perf, Profiling (Redux and React)
