@@ -16,8 +16,8 @@
     - The authoring process
         webpack, tree shaking, innerloop vs dev loop, demo hot loading
     - The browser
-- HTML and CSS
-- JavaScript/Modularity & Typescript?
+2.  HTML and CSS
+3.  JavaScript/Modularity & Typescript?
 Lunch
 - Intro to React & Component Hierarchy (React vs React Native)
 - Static Site
