@@ -16,6 +16,8 @@
   $ npm start
 ```
 
+After the project loads in your browser, click on `Step 0 - HTML/CSS/JS`. Then go to the `Day 1: Step 0` page for the lesson and exercise instructions.
+
 ## Additional Resources
 
 - [MDN Web Docs](https://developer.mozilla.org/en-US/)
