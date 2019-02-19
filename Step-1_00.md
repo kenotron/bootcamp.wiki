@@ -1,4 +1,4 @@
-## The Web
+## How the Web Works
 
 A simple web page is rendered on the screen via the following steps
 
@@ -21,8 +21,3 @@ A simple web page is rendered on the screen via the following steps
 
 ![MDN Page Load](https://user-images.githubusercontent.com/1434956/53033758-9da8d580-3426-11e9-9ab8-09f42ccab9a8.png)
 
-## Takeaways
-
-1. Website code is delivered on demand. This means it's always up to date, but load times can be affected by file quantity, file size, and file complexity.
-    - Caching can make load times faster, but also complicates freshness
-2. 
