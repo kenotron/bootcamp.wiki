@@ -6,8 +6,8 @@ A simple web page is rendered on the screen via the following steps
 
 1. You instruct the browser which webpage you'd like to see
 2. The browser looks up the site in a 'DNS Server'
-    - This is like a big phone book for website server addresses (example.com == 93.184.216.34)
-3. The browser asks the server to send over a specific page of the website `http://example.com` or `http://example.com/about.html`
+    - This is like a big phone book for website server addresses
+3. The browser asks the server to send over a specific page of the website `developer.mozilla.org`
     - If asked for a 'root' level address, most servers will return `'root'/index.html` 
 4. The server sends the HTML file back to the browser
 5. The browser starts to read the HTML file from the top to the bottom, *stopping any time that additional resources are required
