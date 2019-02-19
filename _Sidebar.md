@@ -1,6 +1,6 @@
 ## Day 1
 - [Step 00](Day-1-Step-00)
-  - [Demo](Step-1_00-Demo)
+  - [Demo](Day-1-Step-00-Demo)
 - Step 01
   - Demo
   - Exercise
