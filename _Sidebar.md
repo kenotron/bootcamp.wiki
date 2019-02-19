@@ -7,3 +7,47 @@
 - Step 02
   - Demo
   - Exercise
+- Step 03
+  - Demo
+  - Exercise
+- Step 04
+  - Demo
+  - Exercise
+- Step 05
+  - Demo
+  - Exercise
+- Step 06
+  - Demo
+  - Exercise
+- Step 07
+  - Demo
+  - Exercise
+
+## Day 2
+- Step 01
+  - Demo
+  - Exercise
+- Step 02
+  - Demo
+  - Exercise
+- Step 03
+  - Demo
+  - Exercise
+- Step 04
+  - Demo
+  - Exercise
+- Step 05
+  - Demo
+  - Exercise
+- Step 06
+  - Demo
+  - Exercise
+- Step 07
+  - Demo
+  - Exercise
+- Step 08
+  - Demo
+  - Exercise
+- Step 09
+  - Demo
+  - Exercise
